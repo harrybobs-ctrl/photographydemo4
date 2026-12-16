@@ -1,0 +1,367 @@
+{
+  "note": "All images and videos are free-to-use media from Pexels (https://www.pexels.com/license/). Replace with the client's own work before going live.",
+  "pages": {
+    "home/services": [
+      {
+        "service": "Wedding Photography & Cinematography",
+        "pexelsId": 19613670,
+        "alt": "Bride and groom in traditional Indian wedding attire",
+        "url": "https://images.pexels.com/photos/19613670/pexels-photo-19613670.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "exact"
+      },
+      {
+        "service": "Pre-Wedding & Post-Wedding Shoots",
+        "pexelsId": 8483801,
+        "alt": "Indian couple relaxing by a lake during a pre-wedding shoot",
+        "url": "https://images.pexels.com/photos/8483801/pexels-photo-8483801.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "exact"
+      },
+      {
+        "service": "Engagements & Receptions",
+        "pexelsId": 39625024,
+        "alt": "Couple celebrating their engagement outdoors in traditional attire",
+        "url": "https://images.pexels.com/photos/39625024/pexels-photo-39625024.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "exact"
+      },
+      {
+        "service": "Family Celebrations",
+        "pexelsId": 36856109,
+        "alt": "Expectant mother smiling at a decorated baby shower",
+        "url": "https://images.pexels.com/photos/36856109/pexels-photo-36856109.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "exact"
+      },
+      {
+        "service": "Professional Event Coverage",
+        "pexelsId": 34717651,
+        "alt": "Bharatanatyam dancer performing on stage",
+        "url": "https://images.pexels.com/photos/34717651/pexels-photo-34717651.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "exact"
+      },
+      {
+        "service": "Advanced Event Services",
+        "pexelsId": 5858521,
+        "alt": "Photographer flying a camera drone for aerial event coverage",
+        "url": "https://images.pexels.com/photos/5858521/pexels-photo-5858521.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "closest"
+      },
+      {
+        "service": "Portraits & Studio Photography",
+        "pexelsId": 30697991,
+        "alt": "Photographer working with a model in a lit studio",
+        "url": "https://images.pexels.com/photos/30697991/pexels-photo-30697991.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "closest"
+      },
+      {
+        "service": "Premium Albums & Digital Services",
+        "pexelsId": 26219893,
+        "alt": "Open wedding album showing printed couple photographs",
+        "url": "https://images.pexels.com/photos/26219893/pexels-photo-26219893.jpeg?auto=compress&cs=tinysrgb&w=1920",
+        "match": "closest"
+      }
+    ],
+    "events": {
+      "wedding": [
+        {
+          "pexelsId": 19613670,
+          "alt": "Newlywed Indian couple in traditional wedding clothes",
+          "url": "https://images.pexels.com/photos/19613670/pexels-photo-19613670.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 12584892,
+          "alt": "Close-up of hands during a traditional Indian wedding ritual",
+          "url": "https://images.pexels.com/photos/12584892/pexels-photo-12584892.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 32923331,
+          "alt": "Groom surrounded by family during the wedding ceremony",
+          "url": "https://images.pexels.com/photos/32923331/pexels-photo-32923331.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "christian-wedding": [
+        {
+          "pexelsId": 9720087,
+          "alt": "Bride and groom at the altar of Sacred Heart Church in India",
+          "url": "https://images.pexels.com/photos/9720087/pexels-photo-9720087.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 16972233,
+          "alt": "Bride and groom at the altar during a church wedding ceremony",
+          "url": "https://images.pexels.com/photos/16972233/pexels-photo-16972233.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 17529867,
+          "alt": "Couple standing at a decorated church altar",
+          "url": "https://images.pexels.com/photos/17529867/pexels-photo-17529867.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        }
+      ],
+      "nikkah": [
+        {
+          "pexelsId": 26990489,
+          "alt": "South Asian couple celebrating their wedding indoors",
+          "url": "https://images.pexels.com/photos/26990489/pexels-photo-26990489.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 38080276,
+          "alt": "South Asian bride wearing bridal jewellery and henna",
+          "url": "https://images.pexels.com/photos/38080276/pexels-photo-38080276.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 5736611,
+          "alt": "Bride's hands decorated with intricate mehndi designs",
+          "url": "https://images.pexels.com/photos/5736611/pexels-photo-5736611.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "pre-wedding": [
+        {
+          "pexelsId": 8483801,
+          "alt": "Indian couple relaxing under a tree by a lake",
+          "url": "https://images.pexels.com/photos/8483801/pexels-photo-8483801.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 8483799,
+          "alt": "Couple posing in a desert setting for a pre-wedding shoot",
+          "url": "https://images.pexels.com/photos/8483799/pexels-photo-8483799.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 32413738,
+          "alt": "Couple posing beside a historic temple",
+          "url": "https://images.pexels.com/photos/32413738/pexels-photo-32413738.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "baby-photoshoot": [
+        {
+          "pexelsId": 30012170,
+          "alt": "Indian newborn sleeping peacefully in a cradle",
+          "url": "https://images.pexels.com/photos/30012170/pexels-photo-30012170.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 32989520,
+          "alt": "Baby in a traditional Indian outfit sitting indoors",
+          "url": "https://images.pexels.com/photos/32989520/pexels-photo-32989520.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 7906863,
+          "alt": "South Asian baby lying on a white bed",
+          "url": "https://images.pexels.com/photos/7906863/pexels-photo-7906863.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "baby-shower": [
+        {
+          "pexelsId": 36856109,
+          "alt": "Smiling expectant mother at a decorated baby shower",
+          "url": "https://images.pexels.com/photos/36856109/pexels-photo-36856109.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 14917550,
+          "alt": "Couple in traditional Indian clothes celebrating pregnancy",
+          "url": "https://images.pexels.com/photos/14917550/pexels-photo-14917550.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 37245185,
+          "alt": "Pregnant woman in a silk saree and jewellery smiling outdoors",
+          "url": "https://images.pexels.com/photos/37245185/pexels-photo-37245185.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "birthday": [
+        {
+          "pexelsId": 18358476,
+          "alt": "Baby celebrating a first birthday with ONE decorations",
+          "url": "https://images.pexels.com/photos/18358476/pexels-photo-18358476.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 12934446,
+          "alt": "Indian family celebrating a baby's birthday",
+          "url": "https://images.pexels.com/photos/12934446/pexels-photo-12934446.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 27524578,
+          "alt": "Indian girl at a birthday party with balloons",
+          "url": "https://images.pexels.com/photos/27524578/pexels-photo-27524578.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "cocktail-party": [
+        {
+          "pexelsId": 6405783,
+          "alt": "Friends celebrating with champagne and confetti",
+          "url": "https://images.pexels.com/photos/6405783/pexels-photo-6405783.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 6405661,
+          "alt": "Guests celebrating with drinks at an evening party",
+          "url": "https://images.pexels.com/photos/6405661/pexels-photo-6405661.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 16985187,
+          "alt": "Elegantly decorated event hall ready for a party",
+          "url": "https://images.pexels.com/photos/16985187/pexels-photo-16985187.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        }
+      ],
+      "engagement": [
+        {
+          "pexelsId": 6413165,
+          "alt": "Couple exchanging engagement rings with mehendi and bangles",
+          "url": "https://images.pexels.com/photos/6413165/pexels-photo-6413165.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 39625024,
+          "alt": "Couple celebrating their engagement outdoors",
+          "url": "https://images.pexels.com/photos/39625024/pexels-photo-39625024.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 21608479,
+          "alt": "Joined hands showing an engagement ring",
+          "url": "https://images.pexels.com/photos/21608479/pexels-photo-21608479.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ],
+      "puberty": [
+        {
+          "pexelsId": 12214974,
+          "alt": "Young South Asian woman in traditional attire",
+          "url": "https://images.pexels.com/photos/12214974/pexels-photo-12214974.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 39180811,
+          "alt": "Young woman in a Kerala saree indoors",
+          "url": "https://images.pexels.com/photos/39180811/pexels-photo-39180811.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 27155542,
+          "alt": "Young woman in a white saree with flower garlands",
+          "url": "https://images.pexels.com/photos/27155542/pexels-photo-27155542.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        }
+      ],
+      "holy-communion": [
+        {
+          "pexelsId": 37479647,
+          "alt": "Guests seated in a decorated church during a ceremony",
+          "url": "https://images.pexels.com/photos/37479647/pexels-photo-37479647.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 3212018,
+          "alt": "Church ceremony with a floral archway and seated guests",
+          "url": "https://images.pexels.com/photos/3212018/pexels-photo-3212018.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        },
+        {
+          "pexelsId": 31138818,
+          "alt": "White roses and greenery lining a church aisle",
+          "url": "https://images.pexels.com/photos/31138818/pexels-photo-31138818.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "closest"
+        }
+      ],
+      "housewarming": [
+        {
+          "pexelsId": 18708793,
+          "alt": "Fire ritual with offerings during a ceremony in Tamil Nadu",
+          "url": "https://images.pexels.com/photos/18708793/pexels-photo-18708793.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 8818748,
+          "alt": "Hand lighting a brass oil lamp beside a Ganesha idol",
+          "url": "https://images.pexels.com/photos/8818748/pexels-photo-8818748.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        },
+        {
+          "pexelsId": 4105330,
+          "alt": "Ceremonial offering of flowers, fruits and grains",
+          "url": "https://images.pexels.com/photos/4105330/pexels-photo-4105330.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "match": "exact"
+        }
+      ]
+    },
+    "pricing": [
+      {
+        "package": "Birthday & New Born Baby & Maternity",
+        "pexelsId": 15024894,
+        "alt": "Baby in vibrant traditional clothing being cradled",
+        "url": "https://images.pexels.com/photos/15024894/pexels-photo-15024894.jpeg?auto=compress&cs=tinysrgb&w=1920"
+      },
+      {
+        "package": "Wedding",
+        "pexelsId": 35069916,
+        "alt": "Indian couple in traditional attire embracing outdoors",
+        "url": "https://images.pexels.com/photos/35069916/pexels-photo-35069916.jpeg?auto=compress&cs=tinysrgb&w=1920"
+      },
+      {
+        "package": "Lifestyle & Events",
+        "pexelsId": 12168610,
+        "alt": "Woman celebrating her sixtieth birthday with flowers and cake",
+        "url": "https://images.pexels.com/photos/12168610/pexels-photo-12168610.jpeg?auto=compress&cs=tinysrgb&w=1920"
+      },
+      {
+        "package": "Celebrity & Portfolio",
+        "pexelsId": 36951188,
+        "alt": "Woman in a red saree with gold jewellery posing for a portfolio",
+        "url": "https://images.pexels.com/photos/36951188/pexels-photo-36951188.jpeg?auto=compress&cs=tinysrgb&w=1920"
+      },
+      {
+        "package": "Product & Corporate",
+        "pexelsId": 23991039,
+        "alt": "Studio set up with camera and reflector for product photography",
+        "url": "https://images.pexels.com/photos/23991039/pexels-photo-23991039.jpeg?auto=compress&cs=tinysrgb&w=1920"
+      }
+    ]
+  },
+  "closestMatchNotes": {
+    "holy-communion": "No free Indian First Communion photos found; church ceremony and aisle images used instead.",
+    "puberty": "No free Manjal Neerattu photos found; young women in traditional sarees used instead.",
+    "cocktail-party": "Generic celebration and decorated hall images; no Indian sangeet-specific photos found.",
+    "christian-wedding": "One image is from Sacred Heart Church, India; the other two are church altar ceremonies outside India.",
+    "Advanced Event Services": "Drone photography image represents drones, LED setups and live streaming.",
+    "Premium Albums & Digital Services": "Wedding album image represents albums, printing, framing and restoration."
+  },
+  "videos": {
+    "couple": {
+      "file": "https://videos.pexels.com/video-files/40474721/17295834_1920_1080_60fps.mp4",
+      "poster": "https://images.pexels.com/videos/40474721/pexels-photo-40474721.jpeg?auto=compress&cs=tinysrgb&w=1280"
+    },
+    "ritual": {
+      "file": "https://videos.pexels.com/video-files/35011906/14832179_1920_1080_50fps.mp4",
+      "poster": "https://images.pexels.com/videos/35011906/bridal-groom-hindu-wedding-india-35011906.jpeg?auto=compress&cs=tinysrgb&w=1280"
+    },
+    "fire": {
+      "file": "https://videos.pexels.com/video-files/15157547/15157547-hd_1920_1080_25fps.mp4",
+      "poster": "https://images.pexels.com/videos/15157547/pexels-photo-15157547.jpeg?auto=compress&cs=tinysrgb&w=1280"
+    },
+    "decor": {
+      "file": "https://videos.pexels.com/video-files/35300398/14956176_1920_1080_50fps.mp4",
+      "poster": "https://images.pexels.com/videos/35300398/decoration-flower-flower-decoration-flowers-35300398.jpeg?auto=compress&cs=tinysrgb&w=1280"
+    },
+    "lamp": {
+      "file": "https://videos.pexels.com/video-files/35011832/14832175_1920_1080_50fps.mp4",
+      "poster": "https://images.pexels.com/videos/35011832/bridal-groom-hindu-wedding-india-35011832.jpeg?auto=compress&cs=tinysrgb&w=1280"
+    }
+  }
+}

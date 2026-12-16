@@ -1,0 +1,116 @@
+/* =====================================================================
+   responsive.css — layout changes by screen width
+   Tested widths: 320 360 375 390 393 414 430 768 820 1024 1280 1366 1440 1920
+   ===================================================================== */
+
+/* Very small phones (iPhone SE 1st gen, 320px) */
+@media (max-width: 359px) {
+  :root { --header-h: 64px; }
+  .brand__mark { width: 40px; height: 40px; font-size: .95rem; }
+  .brand__name { font-size: .92rem; }
+  .brand__tag { display: none; }
+  .stats { grid-template-columns: 1fr; }
+  .nav-actions { grid-template-columns: 1fr; }
+  .hero__actions .btn { width: 100%; }
+}
+
+/* Phones up to 479px */
+@media (max-width: 479px) {
+  .brand__name { font-size: .95rem; }
+  .brand__tag { display: none; }
+  .traditions { grid-template-columns: 1fr 1fr 1fr; gap: 4px; }
+  .traditions figcaption { padding: 20px 4px 8px; }
+  .event-tile span { padding: 24px 6px 10px; }
+}
+
+/* Large phones / small tablets */
+@media (min-width: 560px) {
+  .card-grid, .testimonial-grid, .price-grid, .stream-list { grid-template-columns: repeat(2, 1fr); }
+  .event-index { grid-template-columns: repeat(3, 1fr); }
+  .photo-row { grid-template-columns: repeat(3, 1fr); }
+  .photo-row a:first-child { grid-column: auto; }
+  .form-row { grid-template-columns: 1fr 1fr; }
+}
+
+/* Tablets: iPad Mini / iPad / iPad Air (768 – 820) */
+@media (min-width: 768px) {
+  :root { --header-h: 80px; }
+  .brand__mark { width: 52px; height: 52px; font-size: 1.15rem; }
+  .brand__name { font-size: 1.2rem; }
+  .about-photos img { aspect-ratio: 3/4; }
+  .event-index { grid-template-columns: repeat(4, 1fr); }
+  .event-block__head { grid-template-columns: 1fr 1.4fr; align-items: end; }
+  .contact-grid { grid-template-columns: 1fr 1.2fr; }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+  .film-grid--2 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* iPad Pro portrait, small laptops */
+@media (min-width: 1024px) {
+  .about-grid { grid-template-columns: 1.05fr 1fr; }
+  .card-grid { grid-template-columns: repeat(4, 1fr); }
+  .testimonial-grid, .stream-list { grid-template-columns: repeat(3, 1fr); }
+  .price-grid { grid-template-columns: repeat(3, 1fr); }
+  .event-index { grid-template-columns: repeat(6, 1fr); }
+}
+
+/* Desktop navigation */
+@media (min-width: 1200px) {
+  .nav-toggle { display: none; }
+  .primary-nav {
+    position: static; transform: none; visibility: visible; background: transparent;
+    padding: 0; overflow: visible; display: flex; align-items: center; gap: 22px;
+  }
+  .primary-nav ul { display: flex; align-items: center; gap: clamp(14px, 1.4vw, 24px); }
+  .primary-nav li { border: 0; }
+  .primary-nav a {
+    min-height: 44px; font-size: 0.8rem; letter-spacing: 0.1em; position: relative; white-space: nowrap;
+  }
+  .primary-nav ul a::after {
+    content: ""; position: absolute; left: 0; right: 100%; bottom: 8px; height: 2px; background: var(--gold);
+    transition: right .25s;
+  }
+  .primary-nav ul a:hover::after, .primary-nav ul a[aria-current="page"]::after { right: 0; }
+  .nav-actions { display: flex; margin: 0; gap: 10px; }
+  .nav-actions .btn { width: auto; min-height: 44px; padding: 10px 16px; font-size: .72rem; }
+  .brand__name { max-width: 240px; font-size: 1.05rem; }
+  .brand__tag { display: none; }
+}
+@media (min-width: 1200px) and (max-width: 1365px) {
+  .primary-nav { gap: 14px; }
+  .primary-nav ul { gap: 13px; }
+  .primary-nav a { font-size: 0.74rem; letter-spacing: 0.06em; }
+}
+
+@media (min-width: 1366px) {
+  :root { --wrap: 1280px; }
+  .primary-nav a { font-size: 0.82rem; }
+}
+
+@media (min-width: 1440px) {
+  :root { --wrap: 1320px; }
+  .brand__name { max-width: 300px; }
+}
+@media (min-width: 1600px) {
+  .brand__tag { display: block; max-width: 300px; white-space: normal; }
+}
+
+@media (min-width: 1920px) {
+  :root { --wrap: 1480px; }
+  body { font-size: 17px; }
+  .card-grid { gap: 32px; }
+}
+
+/* Landscape phones: keep the hero readable */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { min-height: auto; }
+  .hero__content { padding: 48px 0; }
+  .hero__scroll { display: none; }
+}
+
+/* Print */
+@media print {
+  .site-header, .wa-float, .hero__media, .site-footer .social { display: none !important; }
+  .hero, .page-banner { color: #000; background: none; min-height: 0; }
+  .hero h1, .page-banner h1 { color: #000; text-shadow: none; }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/</loc><lastmod>2026-12-16</lastmod><priority>1.0</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/about/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/wedding-films/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/pricing/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/live-stream/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/testimonials/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/contact/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/privacy-policy/</loc><lastmod>2026-12-16</lastmod><priority>0.3</priority></url>
+  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/terms-and-conditions/</loc><lastmod>2026-12-16</lastmod><priority>0.3</priority></url>
+</urlset>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-root="./" data-path="404.html" data-nav="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* GitHub Pages serves this file for any unknown path.
+   1) Pretty demo links: /demo/<client-id>/ -> /?c=<client-id>
+   2) Otherwise show a friendly "page not found". */
+(function () {
+  var path = location.pathname;
+  var m = path.match(/^(.*?)\/demo\/([a-z0-9-]+)\/?/i);
+  if (m) { location.replace(m[1] + "/?c=" + m[2].toLowerCase() + location.hash); return; }
+  /* Work out the site root so styles and links load at any depth.
+     Project site: https://USERNAME.github.io/REPOSITORY-NAME/  -> "/REPOSITORY-NAME/"
+     User site or custom domain: set SITE_BASE to "/". */
+  var SITE_BASE = "";
+  if (!SITE_BASE) {
+    var seg = path.split("/")[1];
+    SITE_BASE = (/\.github\.io$/i.test(location.hostname) && seg) ? "/" + seg + "/" : "/";
+  }
+  document.write('<base href="' + SITE_BASE + '">');
+})();
+</script>
+<title data-tpl="Page Not Found | {businessName}">Page Not Found</title>
+<meta name="description" content="The page you are looking for could not be found." data-tpl-content="The page you are looking for could not be found on the {businessName} website.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Home">
+      <span class="brand__mark" data-logo>YS</span>
+      <span class="brand__text"><strong class="brand__name"><span data-bind="businessName">Your Studio Name</span></strong>
+      <span class="brand__tag"><span data-bind="tagline">Wedding Photography</span></span></span>
+    </a>
+    <a class="btn btn--gold" href="https://wa.me/" data-href="whatsapp" target="_blank" rel="noopener">Book Now</a>
+  </div>
+</header>
+<main id="main" class="section notfound">
+  <div class="wrap">
+    <p class="big">404</p>
+    <h1>This page could not be found</h1>
+    <p>The link may be old or mistyped. Let us take you back to the good moments.</p>
+    <div class="hero__actions">
+      <a class="btn btn--maroon" href="./">Back to Home</a>
+      <a class="btn btn--outline" href="services/">See Events</a>
+      <a class="btn btn--outline" href="contact/">Contact Us</a>
+    </div>
+  </div>
+</main>
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/navigation.js"></script>
+</body>
+</html>

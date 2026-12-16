@@ -1,0 +1,133 @@
+{
+  "specialities": [
+    {
+      "title": "Wedding Photography & Cinematography",
+      "summary": "Classic, candid and cinematic wedding coverage.",
+      "link": "services/#wedding"
+    },
+    {
+      "title": "Pre-Wedding & Post-Wedding Shoots",
+      "summary": "Love stories, beautifully told on camera.",
+      "link": "services/#pre-wedding"
+    },
+    {
+      "title": "Engagements & Receptions",
+      "summary": "Graceful coverage of every special moment.",
+      "link": "services/#engagement"
+    },
+    {
+      "title": "Family Celebrations",
+      "summary": "Baby showers, birthdays, puberty functions, naming ceremonies and ear-piercing rituals.",
+      "link": "services/#baby-shower"
+    },
+    {
+      "title": "Professional Event Coverage",
+      "summary": "Corporate events, industrial shoots and classical dance photography.",
+      "link": "services/#events"
+    },
+    {
+      "title": "Advanced Event Services",
+      "summary": "Drone photography, backstage LED walls and live event streaming.",
+      "link": "live-stream/"
+    },
+    {
+      "title": "Portraits & Studio Photography",
+      "summary": "Professional individual, family and creative portrait sessions.",
+      "link": "pricing/"
+    },
+    {
+      "title": "Premium Albums & Digital Services",
+      "summary": "Custom-designed albums, digital printing, photo framing and photo restoration.",
+      "link": "contact/"
+    }
+  ],
+  "events": [
+    {
+      "slug": "wedding",
+      "name": "Wedding",
+      "description": "From the muhurtham to the reception, we capture every ritual, every tear of joy and every candid laugh of your <city> wedding in rich, true-to-life colour."
+    },
+    {
+      "slug": "christian-wedding",
+      "name": "Christian Wedding",
+      "description": "Church vows, the walk down the aisle and the joyful reception that follows, captured with quiet respect for the ceremony."
+    },
+    {
+      "slug": "nikkah",
+      "name": "Nikkah",
+      "description": "Graceful coverage of the Nikkah, the mehndi and the walima, with every family moment preserved with care."
+    },
+    {
+      "slug": "pre-wedding",
+      "name": "Pre Wedding Photo Session",
+      "description": "Relaxed, styled sessions at beaches, temples and heritage spots in and around <city>, made for save-the-dates and wedding-day screens."
+    },
+    {
+      "slug": "baby-photoshoot",
+      "name": "Baby Photoshoot",
+      "description": "Safe, gentle newborn and baby sessions with soft themes, props and plenty of patience for little ones."
+    },
+    {
+      "slug": "baby-shower",
+      "name": "Baby Shower",
+      "description": "Valaikappu and seemantham celebrations captured in full colour, from the bangle ceremony to the family blessings."
+    },
+    {
+      "slug": "birthday",
+      "name": "Birthday",
+      "description": "First birthdays, sixtieth birthdays and everything in between, with candid moments, décor details and family portraits."
+    },
+    {
+      "slug": "cocktail-party",
+      "name": "Cocktail Party",
+      "description": "Stylish coverage of sangeet nights and cocktail parties, with low-light expertise for the dance floor."
+    },
+    {
+      "slug": "engagement",
+      "name": "Engagement",
+      "description": "Ring exchange, nichayathartham and family portraits, captured with the same care as the wedding day itself."
+    },
+    {
+      "slug": "puberty",
+      "name": "Puberty",
+      "description": "Manjal neerattu vizha and half-saree functions photographed with warmth, tradition and respect for the family."
+    },
+    {
+      "slug": "holy-communion",
+      "name": "Holy Communion",
+      "description": "First Holy Communion and church celebrations, covered discreetly during the service and joyfully afterwards."
+    },
+    {
+      "slug": "housewarming",
+      "name": "Housewarming",
+      "description": "Graha pravesam rituals, the homam and the first lamp lit in your new home, captured as they unfold."
+    }
+  ],
+  "pricing": [
+    {
+      "package": "Birthday & New Born Baby & Maternity",
+      "range": "₹20,000 – ₹1,50,000",
+      "summary": "Themed newborn studio sessions, graceful maternity portraits and joyful milestone birthday coverage."
+    },
+    {
+      "package": "Wedding",
+      "range": "₹25,000 – ₹5,00,000",
+      "summary": "Full-day cinematic coverage with bridal portraits, candids, ceremony, reception and a premium custom photobook."
+    },
+    {
+      "package": "Lifestyle & Events",
+      "range": "₹25,000 – ₹2,00,000",
+      "summary": "Candid lifestyle portraits, birthdays, housewarmings, anniversaries, corporate events and milestone celebrations."
+    },
+    {
+      "package": "Celebrity & Portfolio",
+      "range": "₹25,000 – ₹3,00,000",
+      "summary": "Editorial fashion portraits, comp-card shoots for new models, actor portfolios and public-figure sessions."
+    },
+    {
+      "package": "Product & Corporate",
+      "range": "₹20,000 – ₹2,00,000",
+      "summary": "E-commerce packshots, lifestyle brand campaigns, catalogues, corporate styling and commercial imagery."
+    }
+  ]
+}
